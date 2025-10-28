@@ -2,7 +2,6 @@ import subprocess
 
 
 def set(wp_path: str):
-    print(wp_path)
     win_path = subprocess.check_output(["wslpath", "-w", wp_path]).decode().strip()
     ps_script = f"""
 $path = "{win_path}"

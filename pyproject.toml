@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=65.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theme"
+version = "0.1.0"
+description = "Theme changer CLI"
+authors = [
+    {name = "Your Name", email = "you@example.com"}
+]
+dependencies = ["click"]
+
+[project.scripts]
+theme = "theme.cli:cli"
+
+[tool.setuptools.package-data]
+"theme" = ["themes/*.json"]
