@@ -2,6 +2,7 @@ import json
 import click
 from pathlib import Path
 import subprocess
+from modules import wallpapers, nvim
 
 THEMES_DIR = Path("themes")
 
@@ -70,7 +71,7 @@ def apply(name):
     with open(THEMES_DIR / f"{name}.json", "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    set_wallpaper(data["wallpaper"])
+    wallpapers.set(data["wallpaper"])
     set_nvim_theme(data["nvim_theme"])
 
 
